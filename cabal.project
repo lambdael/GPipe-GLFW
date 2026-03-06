@@ -1,2 +1,2 @@
 packages: ./GPipe-GLFW
-packages: ./Smoketests
+packages: ../GPipe-Core/GPipe-Core
